@@ -1,0 +1,142 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: content-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-image: url(../aa9ec9d73d0bbfe7971db16f9c67b88c.jpg);
+    background-repeat: no-repeat;
+   
+    background-position: center;
+}
+.fon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    max-width: 400px;
+    width: 100%;
+   padding-top: 20px;
+}   
+
+.foncard {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+
+.foncard h1 {
+    font-size: 48px;
+    color: rgb(247, 247, 247);
+    gap: 5px;
+padding-top: 190px;
+
+}
+
+.foncard h3 {
+    font-size: 22px;
+    text-align: center;
+    width: 400PX;
+    color: rgb(255, 255, 255);
+    padding: 5px 9px;
+}
+
+.fon-input {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 1800px;
+}
+
+.fon-input-parol input {
+    width: 400px;
+    height: 50px;
+    border-radius: 10px;
+    font-size: 28px;
+    max-width: 1800px;
+}
+
+.fon-input-parol {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 30px;
+    max-width: 1800px;
+    gap: 10px;
+}
+
+.fon-input-parol label {
+    font-size: 20px;
+color: rgb(255, 255, 255);
+}
+.fon-input-neym label {
+    font-size: 20px;
+color: rgb(255, 255, 255);
+}
+.fon-input-familya label {
+    font-size: 20px;
+color: rgb(255, 255, 255);
+}
+.fon-input-yosh label {
+    font-size: 20px;
+color: rgb(255, 255, 255);
+}
+.fon-input button {
+    width: 300px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: rgb(70, 70, 228);
+    border: none;
+    font-size: 40px;
+    color: rgb(255, 255, 255);
+}
+
+.admin {
+    margin-right: 10px;
+    display: flex;
+    padding-right: 200px;
+    padding-left: 15px;
+    background-color: rgb(65, 91, 152);
+    justify-content: center;
+    border-radius: 20px;
+    flex-direction: column
+}
+.fon h2{
+    font-size: 22px;
+    color: rgb(255, 254, 254);
+}
+.fon-input-neym input {
+    width: 400px;
+    height: 50px;
+    border-radius: 10px;
+    font-size: 28px;
+    max-width: 1800px;
+}
+.fon-input-familya input {
+    width: 400px;
+    height: 50px;
+    border-radius: 10px;
+    font-size: 28px;
+    max-width: 1800px;
+}
+.fon-input-yosh input {
+    width: 400px;
+    height: 50px;
+    border-radius: 10px;
+    font-size: 28px;
+    max-width: 1800px;
+}
